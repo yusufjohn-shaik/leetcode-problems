@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 4 / 293
-- **Easy:** 1 | **Medium:** 2 | **Hard:** 1
+- **Uploaded:** 5 / 293
+- **Easy:** 2 | **Medium:** 2 | **Hard:** 1
 
 ## Problems
 
@@ -14,3 +14,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 2 | [Add Two Numbers](problems/0002-add-two-numbers/) | Medium | C | 1 ms | [LeetCode](https://leetcode.com/problems/add-two-numbers/) |
 | 4 | [Median of Two Sorted Arrays](problems/0004-median-of-two-sorted-arrays/) | Hard | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) |
 | 7 | [Reverse Integer](problems/0007-reverse-integer/) | Medium | C++ | 5 ms | [LeetCode](https://leetcode.com/problems/reverse-integer/) |
+| 9 | [Palindrome Number](problems/0009-palindrome-number/) | Easy | Python3 | 8 ms | [LeetCode](https://leetcode.com/problems/palindrome-number/) |
