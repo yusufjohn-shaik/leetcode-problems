@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 8 / 293
-- **Easy:** 3 | **Medium:** 4 | **Hard:** 1
+- **Uploaded:** 9 / 293
+- **Easy:** 3 | **Medium:** 5 | **Hard:** 1
 
 ## Problems
 
@@ -18,3 +18,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 11 | [Container With Most Water](problems/0011-container-with-most-water/) | Medium | C++ | 2 ms | [LeetCode](https://leetcode.com/problems/container-with-most-water/) |
 | 12 | [Integer to Roman](problems/0012-integer-to-roman/) | Medium | Python3 | 4 ms | [LeetCode](https://leetcode.com/problems/integer-to-roman/) |
 | 13 | [Roman to Integer](problems/0013-roman-to-integer/) | Easy | Python3 | 2 ms | [LeetCode](https://leetcode.com/problems/roman-to-integer/) |
+| 15 | [3Sum](problems/0015-3sum/) | Medium | Python3 | 647 ms | [LeetCode](https://leetcode.com/problems/3sum/) |
