@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 19 / 293
-- **Easy:** 8 | **Medium:** 9 | **Hard:** 2
+- **Uploaded:** 20 / 293
+- **Easy:** 9 | **Medium:** 9 | **Hard:** 2
 
 ## Problems
 
@@ -29,3 +29,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 32 | [Longest Valid Parentheses](problems/0032-longest-valid-parentheses/) | Hard | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/longest-valid-parentheses/) |
 | 33 | [Search in Rotated Sorted Array](problems/0033-search-in-rotated-sorted-array/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](problems/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
+| 35 | [Search Insert Position](problems/0035-search-insert-position/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-insert-position/) |
