@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 10 / 293
-- **Easy:** 3 | **Medium:** 6 | **Hard:** 1
+- **Uploaded:** 11 / 293
+- **Easy:** 4 | **Medium:** 6 | **Hard:** 1
 
 ## Problems
 
@@ -20,3 +20,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 13 | [Roman to Integer](problems/0013-roman-to-integer/) | Easy | Python3 | 2 ms | [LeetCode](https://leetcode.com/problems/roman-to-integer/) |
 | 15 | [3Sum](problems/0015-3sum/) | Medium | Python3 | 647 ms | [LeetCode](https://leetcode.com/problems/3sum/) |
 | 19 | [Remove Nth Node From End of List](problems/0019-remove-nth-node-from-end-of-list/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) |
+| 20 | [Valid Parentheses](problems/0020-valid-parentheses/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/valid-parentheses/) |
