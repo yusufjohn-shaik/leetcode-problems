@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 11 / 293
-- **Easy:** 4 | **Medium:** 6 | **Hard:** 1
+- **Uploaded:** 12 / 293
+- **Easy:** 5 | **Medium:** 6 | **Hard:** 1
 
 ## Problems
 
@@ -21,3 +21,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 15 | [3Sum](problems/0015-3sum/) | Medium | Python3 | 647 ms | [LeetCode](https://leetcode.com/problems/3sum/) |
 | 19 | [Remove Nth Node From End of List](problems/0019-remove-nth-node-from-end-of-list/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) |
 | 20 | [Valid Parentheses](problems/0020-valid-parentheses/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/valid-parentheses/) |
+| 21 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) |
