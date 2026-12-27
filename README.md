@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 14 / 293
-- **Easy:** 7 | **Medium:** 6 | **Hard:** 1
+- **Uploaded:** 15 / 293
+- **Easy:** 8 | **Medium:** 6 | **Hard:** 1
 
 ## Problems
 
@@ -24,3 +24,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 21 | [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) |
 | 26 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | 27 | [Remove Element](problems/0027-remove-element/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-element/) |
+| 28 | [Find the Index of the First Occurrence in a String](problems/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
