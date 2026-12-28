@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 23 / 293
-- **Easy:** 10 | **Medium:** 11 | **Hard:** 2
+- **Uploaded:** 24 / 293
+- **Easy:** 11 | **Medium:** 11 | **Hard:** 2
 
 ## Problems
 
@@ -33,3 +33,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 43 | [Multiply Strings](problems/0043-multiply-strings/) | Medium | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/multiply-strings/) |
 | 50 | [Pow(x, n)](problems/0050-powx-n/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/powx-n/) |
 | 58 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/length-of-last-word/) |
+| 66 | [Plus One](problems/0066-plus-one/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/plus-one/) |
