@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 26 / 293
-- **Easy:** 13 | **Medium:** 11 | **Hard:** 2
+- **Uploaded:** 27 / 293
+- **Easy:** 14 | **Medium:** 11 | **Hard:** 2
 
 ## Problems
 
@@ -36,3 +36,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 66 | [Plus One](problems/0066-plus-one/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/plus-one/) |
 | 67 | [Add Binary](problems/0067-add-binary/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/add-binary/) |
 | 69 | [Sqrt(x)](problems/0069-sqrtx/) | Easy | Python3 | 3 ms | [LeetCode](https://leetcode.com/problems/sqrtx/) |
+| 70 | [Climbing Stairs](problems/0070-climbing-stairs/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/climbing-stairs/) |
