@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 25 / 293
-- **Easy:** 12 | **Medium:** 11 | **Hard:** 2
+- **Uploaded:** 26 / 293
+- **Easy:** 13 | **Medium:** 11 | **Hard:** 2
 
 ## Problems
 
@@ -35,3 +35,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 58 | [Length of Last Word](problems/0058-length-of-last-word/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/length-of-last-word/) |
 | 66 | [Plus One](problems/0066-plus-one/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/plus-one/) |
 | 67 | [Add Binary](problems/0067-add-binary/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/add-binary/) |
+| 69 | [Sqrt(x)](problems/0069-sqrtx/) | Easy | Python3 | 3 ms | [LeetCode](https://leetcode.com/problems/sqrtx/) |
