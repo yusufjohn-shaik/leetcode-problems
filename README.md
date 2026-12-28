@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 28 / 293
-- **Easy:** 14 | **Medium:** 12 | **Hard:** 2
+- **Uploaded:** 29 / 293
+- **Easy:** 14 | **Medium:** 13 | **Hard:** 2
 
 ## Problems
 
@@ -38,3 +38,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 69 | [Sqrt(x)](problems/0069-sqrtx/) | Easy | Python3 | 3 ms | [LeetCode](https://leetcode.com/problems/sqrtx/) |
 | 70 | [Climbing Stairs](problems/0070-climbing-stairs/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/climbing-stairs/) |
 | 74 | [Search a 2D Matrix](problems/0074-search-a-2d-matrix/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) |
+| 81 | [Search in Rotated Sorted Array II](problems/0081-search-in-rotated-sorted-array-ii/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
