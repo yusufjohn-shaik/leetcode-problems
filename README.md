@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 34 / 293
-- **Easy:** 18 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 35 / 293
+- **Easy:** 19 | **Medium:** 14 | **Hard:** 2
 
 ## Problems
 
@@ -44,3 +44,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 88 | [Merge Sorted Array](problems/0088-merge-sorted-array/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-binary-tree-inorder-traversal/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
 | 100 | [Same Tree](problems/0100-same-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/same-tree/) |
+| 101 | [Symmetric Tree](problems/0101-symmetric-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
