@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 37 / 293
-- **Easy:** 21 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 38 / 293
+- **Easy:** 22 | **Medium:** 14 | **Hard:** 2
 
 ## Problems
 
@@ -47,3 +47,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 101 | [Symmetric Tree](problems/0101-symmetric-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
 | 104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-best-time-to-buy-and-sell-stock/) | Easy | C++ | 2 ms | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
+| 125 | [Valid Palindrome](problems/0125-valid-palindrome/) | Easy | Python3 | 7 ms | [LeetCode](https://leetcode.com/problems/valid-palindrome/) |
