@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 35 / 293
-- **Easy:** 19 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 36 / 293
+- **Easy:** 20 | **Medium:** 14 | **Hard:** 2
 
 ## Problems
 
@@ -45,3 +45,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 94 | [Binary Tree Inorder Traversal](problems/0094-binary-tree-inorder-traversal/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
 | 100 | [Same Tree](problems/0100-same-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/same-tree/) |
 | 101 | [Symmetric Tree](problems/0101-symmetric-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
+| 104 | [Maximum Depth of Binary Tree](problems/0104-maximum-depth-of-binary-tree/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
