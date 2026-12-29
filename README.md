@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 32 / 293
-- **Easy:** 16 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 33 / 293
+- **Easy:** 17 | **Medium:** 14 | **Hard:** 2
 
 ## Problems
 
@@ -42,3 +42,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 82 | [Remove Duplicates from Sorted List II](problems/0082-remove-duplicates-from-sorted-list-ii/) | Medium | C++ | 3 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) |
 | 83 | [Remove Duplicates from Sorted List](problems/0083-remove-duplicates-from-sorted-list/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
 | 88 | [Merge Sorted Array](problems/0088-merge-sorted-array/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
+| 94 | [Binary Tree Inorder Traversal](problems/0094-binary-tree-inorder-traversal/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
