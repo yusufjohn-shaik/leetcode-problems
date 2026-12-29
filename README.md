@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 30 / 293
-- **Easy:** 14 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 31 / 293
+- **Easy:** 15 | **Medium:** 14 | **Hard:** 2
 
 ## Problems
 
@@ -40,3 +40,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 74 | [Search a 2D Matrix](problems/0074-search-a-2d-matrix/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 81 | [Search in Rotated Sorted Array II](problems/0081-search-in-rotated-sorted-array-ii/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
 | 82 | [Remove Duplicates from Sorted List II](problems/0082-remove-duplicates-from-sorted-list-ii/) | Medium | C++ | 3 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) |
+| 83 | [Remove Duplicates from Sorted List](problems/0083-remove-duplicates-from-sorted-list/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
