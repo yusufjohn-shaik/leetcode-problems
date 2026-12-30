@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 41 / 293
-- **Easy:** 24 | **Medium:** 15 | **Hard:** 2
+- **Uploaded:** 42 / 293
+- **Easy:** 24 | **Medium:** 16 | **Hard:** 2
 
 ## Problems
 
@@ -51,3 +51,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 136 | [Single Number](problems/0136-single-number/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/single-number/) |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C++ | 6 ms | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) |
 | 142 | [Linked List Cycle II](problems/0142-linked-list-cycle-ii/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/) |
+| 153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
