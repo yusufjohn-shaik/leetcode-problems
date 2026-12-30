@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 44 / 293
-- **Easy:** 25 | **Medium:** 16 | **Hard:** 3
+- **Uploaded:** 45 / 293
+- **Easy:** 25 | **Medium:** 17 | **Hard:** 3
 
 ## Problems
 
@@ -54,3 +54,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 153 | [Find Minimum in Rotated Sorted Array](problems/0153-find-minimum-in-rotated-sorted-array/) | Medium | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
 | 154 | [Find Minimum in Rotated Sorted Array II](problems/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) |
 | 160 | [Intersection of Two Linked Lists](problems/0160-intersection-of-two-linked-lists/) | Easy | C++ | 55 ms | [LeetCode](https://leetcode.com/problems/intersection-of-two-linked-lists/) |
+| 162 | [Find Peak Element](problems/0162-find-peak-element/) | Medium | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/find-peak-element/) |
