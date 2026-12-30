@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 40 / 293
-- **Easy:** 24 | **Medium:** 14 | **Hard:** 2
+- **Uploaded:** 41 / 293
+- **Easy:** 24 | **Medium:** 15 | **Hard:** 2
 
 ## Problems
 
@@ -50,3 +50,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 125 | [Valid Palindrome](problems/0125-valid-palindrome/) | Easy | Python3 | 7 ms | [LeetCode](https://leetcode.com/problems/valid-palindrome/) |
 | 136 | [Single Number](problems/0136-single-number/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/single-number/) |
 | 141 | [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C++ | 6 ms | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) |
+| 142 | [Linked List Cycle II](problems/0142-linked-list-cycle-ii/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/) |
