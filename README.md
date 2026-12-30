@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 48 / 293
-- **Easy:** 27 | **Medium:** 18 | **Hard:** 3
+- **Uploaded:** 49 / 293
+- **Easy:** 27 | **Medium:** 19 | **Hard:** 3
 
 ## Problems
 
@@ -58,3 +58,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 167 | [Two Sum II - Input Array Is Sorted](problems/0167-two-sum-ii-input-array-is-sorted/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 | 168 | [Excel Sheet Column Title](problems/0168-excel-sheet-column-title/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) |
 | 169 | [Majority Element](problems/0169-majority-element/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/majority-element/) |
+| 176 | [Second Highest Salary](problems/0176-second-highest-salary/) | Medium | Oracle | 367 ms | [LeetCode](https://leetcode.com/problems/second-highest-salary/) |
