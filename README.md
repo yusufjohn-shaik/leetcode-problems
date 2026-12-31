@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 56 / 293
-- **Easy:** 31 | **Medium:** 22 | **Hard:** 3
+- **Uploaded:** 57 / 293
+- **Easy:** 32 | **Medium:** 22 | **Hard:** 3
 
 ## Problems
 
@@ -66,3 +66,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 193 | [Valid Phone Numbers](problems/0193-valid-phone-numbers/) | Easy | Bash | 62 ms | [LeetCode](https://leetcode.com/problems/valid-phone-numbers/) |
 | 194 | [Transpose File](problems/0194-transpose-file/) | Medium | Bash | 44 ms | [LeetCode](https://leetcode.com/problems/transpose-file/) |
 | 195 | [Tenth Line](problems/0195-tenth-line/) | Easy | Bash | 27 ms | [LeetCode](https://leetcode.com/problems/tenth-line/) |
+| 203 | [Remove Linked List Elements](problems/0203-remove-linked-list-elements/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) |
