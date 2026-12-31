@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 50 / 293
-- **Easy:** 28 | **Medium:** 19 | **Hard:** 3
+- **Uploaded:** 51 / 293
+- **Easy:** 28 | **Medium:** 20 | **Hard:** 3
 
 ## Problems
 
@@ -60,3 +60,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 169 | [Majority Element](problems/0169-majority-element/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/majority-element/) |
 | 176 | [Second Highest Salary](problems/0176-second-highest-salary/) | Medium | Oracle | 367 ms | [LeetCode](https://leetcode.com/problems/second-highest-salary/) |
 | 183 | [Customers Who Never Order](problems/0183-customers-who-never-order/) | Easy | Oracle | 532 ms | [LeetCode](https://leetcode.com/problems/customers-who-never-order/) |
+| 189 | [Rotate Array](problems/0189-rotate-array/) | Medium | C++ | 13 ms | [LeetCode](https://leetcode.com/problems/rotate-array/) |
