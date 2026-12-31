@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 54 / 293
-- **Easy:** 30 | **Medium:** 21 | **Hard:** 3
+- **Uploaded:** 55 / 293
+- **Easy:** 30 | **Medium:** 22 | **Hard:** 3
 
 ## Problems
 
@@ -64,3 +64,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/number-of-1-bits/) |
 | 192 | [Word Frequency](problems/0192-word-frequency/) | Medium | Bash | 74 ms | [LeetCode](https://leetcode.com/problems/word-frequency/) |
 | 193 | [Valid Phone Numbers](problems/0193-valid-phone-numbers/) | Easy | Bash | 62 ms | [LeetCode](https://leetcode.com/problems/valid-phone-numbers/) |
+| 194 | [Transpose File](problems/0194-transpose-file/) | Medium | Bash | 44 ms | [LeetCode](https://leetcode.com/problems/transpose-file/) |
