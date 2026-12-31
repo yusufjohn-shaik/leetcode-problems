@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 53 / 293
-- **Easy:** 29 | **Medium:** 21 | **Hard:** 3
+- **Uploaded:** 54 / 293
+- **Easy:** 30 | **Medium:** 21 | **Hard:** 3
 
 ## Problems
 
@@ -63,3 +63,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 189 | [Rotate Array](problems/0189-rotate-array/) | Medium | C++ | 13 ms | [LeetCode](https://leetcode.com/problems/rotate-array/) |
 | 191 | [Number of 1 Bits](problems/0191-number-of-1-bits/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/number-of-1-bits/) |
 | 192 | [Word Frequency](problems/0192-word-frequency/) | Medium | Bash | 74 ms | [LeetCode](https://leetcode.com/problems/word-frequency/) |
+| 193 | [Valid Phone Numbers](problems/0193-valid-phone-numbers/) | Easy | Bash | 62 ms | [LeetCode](https://leetcode.com/problems/valid-phone-numbers/) |
