@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 58 / 293
-- **Easy:** 33 | **Medium:** 22 | **Hard:** 3
+- **Uploaded:** 59 / 293
+- **Easy:** 34 | **Medium:** 22 | **Hard:** 3
 
 ## Problems
 
@@ -68,3 +68,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 195 | [Tenth Line](problems/0195-tenth-line/) | Easy | Bash | 27 ms | [LeetCode](https://leetcode.com/problems/tenth-line/) |
 | 203 | [Remove Linked List Elements](problems/0203-remove-linked-list-elements/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) |
 | 205 | [Isomorphic Strings](problems/0205-isomorphic-strings/) | Easy | C++ | 1 ms | [LeetCode](https://leetcode.com/problems/isomorphic-strings/) |
+| 206 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) |
