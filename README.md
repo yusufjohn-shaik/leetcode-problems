@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 61 / 338
-- **Easy:** 35 | **Medium:** 23 | **Hard:** 3
+- **Uploaded:** 62 / 338
+- **Easy:** 35 | **Medium:** 24 | **Hard:** 3
 
 ## Problems
 
@@ -71,3 +71,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 206 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) |
 | 217 | [Contains Duplicate](problems/0217-contains-duplicate/) | Easy | C++ | 26 ms | [LeetCode](https://leetcode.com/problems/contains-duplicate/) |
 | 75 | [Sort Colors](problems/0075-sort-colors/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/sort-colors/) |
+| 80 | [Remove Duplicates from Sorted Array II](problems/0080-remove-duplicates-from-sorted-array-ii/) | Medium | C++ | 9 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) |
