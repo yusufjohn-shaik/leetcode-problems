@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 66 / 338
-- **Easy:** 37 | **Medium:** 26 | **Hard:** 3
+- **Uploaded:** 67 / 338
+- **Easy:** 37 | **Medium:** 27 | **Hard:** 3
 
 ## Problems
 
@@ -76,3 +76,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 231 | [Power of Two](problems/0231-power-of-two/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/power-of-two/) |
 | 234 | [Palindrome Linked List](problems/0234-palindrome-linked-list/) | Easy | C++ | 3 ms | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) |
 | 237 | [Delete Node in a Linked List](problems/0237-delete-node-in-a-linked-list/) | Medium | C++ | 7 ms | [LeetCode](https://leetcode.com/problems/delete-node-in-a-linked-list/) |
+| 238 | [Product of Array Except Self](problems/0238-product-of-array-except-self/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) |
