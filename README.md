@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 64 / 338
-- **Easy:** 36 | **Medium:** 25 | **Hard:** 3
+- **Uploaded:** 65 / 338
+- **Easy:** 37 | **Medium:** 25 | **Hard:** 3
 
 ## Problems
 
@@ -74,3 +74,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 80 | [Remove Duplicates from Sorted Array II](problems/0080-remove-duplicates-from-sorted-array-ii/) | Medium | C++ | 9 ms | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) |
 | 209 | [Minimum Size Subarray Sum](problems/0209-minimum-size-subarray-sum/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/) |
 | 231 | [Power of Two](problems/0231-power-of-two/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/power-of-two/) |
+| 234 | [Palindrome Linked List](problems/0234-palindrome-linked-list/) | Easy | C++ | 3 ms | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) |
