@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 68 / 338
-- **Easy:** 38 | **Medium:** 27 | **Hard:** 3
+- **Uploaded:** 69 / 338
+- **Easy:** 39 | **Medium:** 27 | **Hard:** 3
 
 ## Problems
 
@@ -78,3 +78,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 237 | [Delete Node in a Linked List](problems/0237-delete-node-in-a-linked-list/) | Medium | C++ | 7 ms | [LeetCode](https://leetcode.com/problems/delete-node-in-a-linked-list/) |
 | 238 | [Product of Array Except Self](problems/0238-product-of-array-except-self/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) |
 | 242 | [Valid Anagram](problems/0242-valid-anagram/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/valid-anagram/) |
+| 258 | [Add Digits](problems/0258-add-digits/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/add-digits/) |
