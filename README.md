@@ -3,8 +3,8 @@
 Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit per problem**).
 
 ## Progress
-- **Uploaded:** 69 / 338
-- **Easy:** 39 | **Medium:** 27 | **Hard:** 3
+- **Uploaded:** 70 / 338
+- **Easy:** 40 | **Medium:** 27 | **Hard:** 3
 
 ## Problems
 
@@ -79,3 +79,4 @@ Daily archive of my accepted LeetCode submissions (**10 problems/day, 1 commit p
 | 238 | [Product of Array Except Self](problems/0238-product-of-array-except-self/) | Medium | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) |
 | 242 | [Valid Anagram](problems/0242-valid-anagram/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/valid-anagram/) |
 | 258 | [Add Digits](problems/0258-add-digits/) | Easy | Python3 | 0 ms | [LeetCode](https://leetcode.com/problems/add-digits/) |
+| 263 | [Ugly Number](problems/0263-ugly-number/) | Easy | C++ | 0 ms | [LeetCode](https://leetcode.com/problems/ugly-number/) |
